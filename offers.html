@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>العروض | Al Halaqa (Sample)</title>
+<meta name="description" content="Sample offers page, not an official website. صفحة عروض تجريبية.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&family=Newsreader:ital,wght@0,400;0,600;1,400&family=Reem+Kufi:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="strip" data-i18n="strip"></div>
+<header class="mast">
+  <div class="mast-top"><span id="dateline"></span><button class="langbtn" id="langBtn" type="button">English</button></div>
+  <h1 class="brand" data-i18n="brand"></h1>
+  <nav class="rule-nav">
+    <a href="index.html#menu" data-i18n="nav_menu"></a>
+    <a href="index.html#wheel" data-i18n="nav_wheel"></a>
+    <a href="offers.html" class="on" data-i18n="nav_offers"></a>
+    <a href="index.html#hours" data-i18n="nav_hours"></a>
+    <a href="index.html#contact" data-i18n="nav_contact"></a>
+  </nav>
+</header>
+<section class="offers">
+  <div class="sec-head"><span class="num">01</span><h2 data-i18n="title"></h2><p data-i18n="hint"></p></div>
+  <div class="offer-grid" id="offerGrid"></div>
+</section>
+<section class="offers prizes">
+  <div class="sec-head"><span class="num">02</span><h2 data-i18n="pz_title"></h2></div>
+  <p class="wheel-sub" data-i18n="pz_sub"></p>
+  <div class="pz-row" id="pzRow"></div>
+  <a class="arrow" href="index.html#wheel" data-i18n="pz_cta"></a>
+</section>
+<footer>
+  <p data-i18n="foot"></p>
+  <p class="credit" data-i18n="credit"></p>
+</footer>
+<script src="offers.js"></script>
+</body>
+</html>

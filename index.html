@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>الحلقة لسمك | Al Halaqa Fish House (Sample)</title>
+<meta name="description" content="Sample restaurant website, not an official website. موقع تجريبي لمطعم.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&family=Newsreader:ital,wght@0,400;0,600;1,400&family=Reem+Kufi:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="strip" data-i18n="strip"></div>
+
+<header class="mast">
+  <div class="mast-top">
+    <span id="dateline"></span>
+    <button class="langbtn" id="langBtn" type="button">English</button>
+  </div>
+  <h1 class="brand" data-i18n="brand"></h1>
+  <nav class="rule-nav">
+    <a href="#menu" data-i18n="nav_menu"></a>
+    <a href="#wheel" data-i18n="nav_wheel"></a>
+    <a href="offers.html" data-i18n="nav_offers"></a>
+    <a href="#hours" data-i18n="nav_hours"></a>
+    <a href="#contact" data-i18n="nav_contact"></a>
+  </nav>
+</header>
+
+<section class="hero">
+  <div class="hero-main">
+    <p class="kicker" id="kicker"></p>
+    <h2 class="giant" id="giant"></h2>
+    <p class="deck" id="deck"></p>
+    <a class="arrow" href="#menu" data-i18n="cta"></a>
+  </div>
+  <aside class="hero-side">
+    <div class="stamp big" aria-hidden="true"><span data-i18n="stamp"></span></div>
+    <svg class="drawing" viewBox="0 0 320 170" aria-hidden="true">
+      <path d="M20 85Q80 12 190 38Q232 48 252 85Q232 122 190 132Q80 158 20 85Z" fill="none" stroke="#14110f" stroke-width="3"/>
+      <path d="M252 85L304 40Q294 85 304 130Z" fill="none" stroke="#14110f" stroke-width="3" stroke-linejoin="round"/>
+      <path d="M120 30Q150 6 178 36M130 140Q150 164 176 134" fill="none" stroke="#14110f" stroke-width="3"/>
+      <g fill="none" stroke="#14110f" stroke-width="2"><path d="M110 60q14 25 0 50M140 56q14 29 0 58M170 58q12 27 0 54M200 64q9 21 0 42"/></g>
+      <path d="M62 74q16 11 0 24" fill="none" stroke="#14110f" stroke-width="3"/>
+      <circle cx="52" cy="76" r="6" fill="#c8321e"/>
+      <path d="M30 96q14 8 28 2" fill="none" stroke="#14110f" stroke-width="3"/>
+    </svg>
+    <div class="special">
+      <p class="sp-h" data-i18n="special_h"></p>
+      <p class="sp-t" data-i18n="special_t"></p>
+      <p class="sp-n" data-i18n="special_n"></p>
+    </div>
+  </aside>
+</section>
+
+<section class="menu" id="menu">
+  <div class="sec-head"><span class="num">01</span><h2 data-i18n="menu_title"></h2><p data-i18n="menu_hint"></p></div>
+  <div class="menu-grid">
+    <div class="list" id="list"></div>
+    <aside class="slip-col">
+      <div class="slip" id="slip" aria-live="polite">
+        <div class="slip-head"><b data-i18n="slip_title"></b><span id="slipNo"></span></div>
+        <div id="slipLines"></div>
+        <div class="slip-sum"><div><span data-i18n="subtotal"></span><b id="slipSub"></b></div><div><span data-i18n="delivery"></span><b id="slipDel"></b></div></div>
+        <div class="free-meter"><div class="fm-bar"><i id="fmFill"></i></div><p id="fmNote"></p></div>
+        <div class="slip-total"><span data-i18n="total"></span><b id="slipTotal">0</b></div>
+        <div class="slip-fields"><p class="sf-h" data-i18n="f_h"></p>
+          <label><span data-i18n="f_addr"></span><input id="fAddr" type="text" autocomplete="off" maxlength="80"></label>
+          <label><span data-i18n="f_tel"></span><input id="fPhone" type="text" inputmode="numeric" autocomplete="off" maxlength="14"></label>
+          <button type="button" id="fFill" class="linkbtn" data-i18n="f_fill"></button>
+          <p class="sf-n" data-i18n="f_note"></p><p class="sf-err" id="fErr" hidden></p></div>
+        <div class="slip-btns">
+          <button type="button" id="orderBtn" data-i18n="order"></button>
+          <button type="button" id="clearBtn" class="plain" data-i18n="clear"></button>
+        </div>
+        <div class="order-msg" id="orderMsg" hidden><p class="msg-h" data-i18n="msg_h"></p><pre id="orderTxt"></pre><p class="msg-n" data-i18n="msg_note"></p></div>
+        <div class="stamp small" id="slipStamp" aria-hidden="true"><span data-i18n="stamp2"></span></div>
+        <p class="slip-note" data-i18n="slip_note"></p>
+      </div>
+    </aside>
+  </div>
+</section>
+
+<section class="wheel" id="wheel">
+  <div class="sec-head"><span class="num">02</span><h2 data-i18n="wheel_title"></h2></div>
+  <p class="wheel-sub" data-i18n="wheel_sub"></p>
+  <div class="wheel-grid">
+    <div class="wheel-box">
+      <i class="pointer" aria-hidden="true"></i>
+      <svg class="wheel-svg" id="wheelSvg" viewBox="-112 -112 224 224" role="img" aria-label="wheel"></svg>
+    </div>
+    <div class="wheel-side">
+      <button type="button" id="spinBtn" class="spin" data-i18n="spin"></button>
+      <div class="ticket" id="ticket" hidden>
+        <p class="t-head" data-i18n="t_head"></p>
+        <p class="t-prize" id="tPrize"></p>
+        <p class="t-code" id="tCode"></p>
+        <p class="t-no" id="tNo"></p>
+        <p class="t-note" data-i18n="t_note"></p>
+      </div>
+      <p class="wheel-lock" id="wheelLock" hidden><span id="wheelLockT"></span> <button type="button" class="linkbtn" id="wheelReset"></button></p>
+      <p class="fine" data-i18n="wheel_fine"></p>
+    </div>
+  </div>
+</section>
+
+<section class="hours" id="hours">
+  <div class="sec-head"><span class="num">03</span><h2 data-i18n="hours_title"></h2></div>
+  <div class="two">
+    <table class="ruled" id="hoursTable"></table>
+    <div class="where">
+      <p class="lab" data-i18n="where"></p>
+      <p class="big" data-i18n="where_t"></p>
+      <div class="mapbox" data-i18n="map_ph"></div>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="sec-head"><span class="num">04</span><h2 data-i18n="contact_title"></h2></div>
+  <p class="contact-big" data-i18n="contact_t"></p>
+  <p class="fine" data-i18n="contact_fine"></p>
+</section>
+
+<footer>
+  <p data-i18n="foot"></p>
+  <p class="credit" data-i18n="credit"></p>
+</footer>
+
+<a class="bar" id="bar" href="#slip"><span id="barN"></span><b id="barT"></b></a>
+<script src="script.js"></script>
+</body>
+</html>
